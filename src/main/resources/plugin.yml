@@ -1,0 +1,56 @@
+name: SheepReplay
+version: '${project.version}'
+main: com.tex.sheepreplay.SheepReplay
+description: SheepReplay回放插件
+author: Tex_Tx
+depend: [ProtocolLib]
+softdepend: [MultiWorld, BedwarsRel]
+
+commands:
+  hytr:
+    description: 回放管理员命令
+    usage: /hytr [start|stop|play|pause|resume|stopreplay|speed|list|delete|reload]
+  replay:
+    description: 打开回放GUI
+    usage: /replay
+  replays:
+    description: 打开管理员回放GUI（显示所有回放）
+    usage: /replays
+    permission: SheepReplay.admin
+  record:
+    description: 打开计费录制GUI
+    usage: /record [start|stop|take|give]
+  inv:
+    description: 查看回放中玩家的背包
+    usage: /inv <玩家ID>
+
+permissions:
+  SheepReplay.admin:
+    description: 管理员权限
+    default: op
+    children:
+      SheepReplay.record: true
+      SheepReplay.replay: true
+      SheepReplay.list: true
+      SheepReplay.delete: true
+      SheepReplay.reload: true
+
+  SheepReplay.record:
+    description: 记录权限
+    default: op
+
+  SheepReplay.replay:
+    description: 回放权限
+    default: op
+
+  SheepReplay.list:
+    description: 列表权限
+    default: op
+
+  SheepReplay.delete:
+    description: 删除权限
+    default: op
+
+  SheepReplay.reload:
+    description: 重新加载权限
+    default: op

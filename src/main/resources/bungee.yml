@@ -1,0 +1,5 @@
+name: SheepReplay
+main: com.tex.sheepreplay.bungee.BungeeMain
+version: '${project.version}'
+description: SheepReplay回放插件
+author: Tex_Tx

@@ -1,0 +1,69 @@
+mode: RECORD
+
+database:
+  enabled: true
+  host: localhost
+  port: 3306
+  database: minecraft
+  username: root
+  password: password
+  max-pool-size: 5
+  min-idle: 2
+
+recording:
+  default-world: game
+  save-snapshot: true
+  max-time: 0
+  auto-save: true
+  auto-save-interval: 60
+
+replay:
+  default-speed: 1
+  max-viewers: 10
+  world-enabled: true
+  world-name: replay_world
+  return-world: world
+  lobby-server: lobby
+  system-name: "SheepReplay回放系统"
+  scoreboard-footer: ""
+
+replay-server: replay
+
+server-name: ""
+
+global-config-path:
+
+language:
+  default: zh
+  data-path: ""
+
+# 存储设置
+storage:
+  path:
+  retention-days: 30
+  auto-cleanup: false
+
+debug:
+  enabled: false
+  log-level: INFO
+
+
+billing:
+  recording-enabled: true
+
+tcp:
+  enabled: false
+  server-id: ""
+  bc-host: 127.0.0.1
+  bc-port: 9527
+
+report:
+  duration-seconds: 60
+  extend-seconds: 10
+  cooldown-minutes: 5
+  reporter-cooldown-minutes: 10
+
+auto-update:
+  enabled: true
+  check-path: /opt/SheepReplay/update/
+  check-interval-minutes: 60

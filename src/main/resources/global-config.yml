@@ -1,0 +1,10 @@
+games:
+  bw:
+    display-name: "起床战争"
+    english-name: "bedwars"
+    item: BED
+
+map-names:
+  practice:
+    world: "竞技场"
+    game: "游戏"
